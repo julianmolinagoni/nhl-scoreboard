@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHL Live Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scoreboard-container">
+        <div class="header">
+            <div class="header-top">
+                <h1>NHL LIVE SCORES</h1>
+                <button id="theme-toggle" class="theme-btn">🌙</button>
+            </div>
+            <div class="status-bar">
+                <div class="last-updated">Last updated: <span id="timestamp">--</span></div>
+                <div class="performance-metrics">
+                    <span id="api-status">API: --</span>
+                    <span id="response-time">Response: --ms</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="games-container" class="games-grid">
+            <div class="loading">Loading games...</div>
+        </div>
+        
+        <div class="refresh-controls">
+            <button id="refresh-btn">Refresh Scores</button>
+            <label>
+                <input type="checkbox" id="auto-refresh" checked>
+                Auto-refresh (30s)
+            </label>
+            <label>
+                <input type="checkbox" id="carousel-mode">
+                Carousel Mode (4s)
+            </label>
+            <div class="team-selection">
+                <select id="team-filter">
+                    <option value="">Select Team</option>
+                </select>
+                <button id="clear-teams">Clear</button>
+                <div class="selected-teams">Teams: <span id="selected-teams">All Teams</span></div>
+            </div>
+            <div class="demo-controls">
+                <button id="demo-score">Demo Score</button>
+                <button id="demo-period">Demo Period</button>
+                <button id="demo-powerplay">Demo Power Play</button>
+                <label>
+                    <input type="checkbox" id="notifications-enabled">
+                    Browser Notifications
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

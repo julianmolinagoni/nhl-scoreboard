@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  nhl-scoreboard:
+    build: .
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    environment:
+      - TZ=America/New_York  # EST timezone for game logic
+    volumes:
+      - /etc/localtime:/etc/localtime:ro  # Sync Pi timezone
